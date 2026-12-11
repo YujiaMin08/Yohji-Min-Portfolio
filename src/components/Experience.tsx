@@ -183,7 +183,21 @@ type ExperienceRow = {
 
 const EXPERIENCE_ROWS: ExperienceRow[] = [
   {
-    date: "JUN 2026 - PRESENT",
+    date: "JUL 2026 - PRESENT",
+    role: "AI Product Manager Intern",
+    company: "TikTok LIVE - Ecosystem Governance",
+    link: "https://www.tiktok.com/",
+    logo: "/logos/tiktok.png",
+    preview: {
+      href: "https://www.tiktok.com/",
+      hostLine: "tiktok.com",
+      title: "TikTok LIVE",
+      body: "AI product work on user protection and creator education within TikTok LIVE's ecosystem governance team.",
+      thumbSrc: "/logos/tiktok.png",
+    },
+  },
+  {
+    date: "JUN 2026 - JUL 2026",
     role: "AI Product Manager",
     company: "TikTok - Platform Responsibility",
     link: "https://www.tiktok.com/",

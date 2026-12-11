@@ -34,9 +34,10 @@ export const Hero = () => {
             
             <p className="text-brand-muted text-lg md:text-xl font-light leading-relaxed max-w-xl">
               <span className="text-2xl md:text-3xl font-medium text-brand-dark mr-1">Hi!</span>
-              I'm Yohji Min, a junior student at Northwestern University studying Computer Science and Radio/Television/Film, 
+              I'm Yohji Min, a senior at Northwestern University studying Computer Science and Radio/Television/Film, 
               building the future of Generative AI and immersive experiences through 
               product management, full-stack engineering, and creative vision.
+              {" "}I'm currently an AI product manager intern on the TikTok LIVE Ecosystem Governance team.
             </p>
           </motion.div>
 

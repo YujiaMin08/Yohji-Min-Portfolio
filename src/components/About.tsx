@@ -42,8 +42,10 @@ export const About = () => {
               </h2>
               <div className="space-y-6 text-lg md:text-xl font-light text-brand-muted leading-relaxed">
                 <p>
-                  I&apos;m Yohji Min, a Junior at Northwestern University
-                  studying Computer Science and Radio/Television/Film. Years
+                  I&apos;m Yohji Min, a senior at Northwestern University
+                  studying Computer Science and Radio/Television/Film. I currently
+                  work as an AI product manager intern on the TikTok LIVE Ecosystem
+                  Governance team. Years
                   spent living across China, Canada, and the United States have
                   given me a global lens on how people, cultures, and markets
                   actually use technology.

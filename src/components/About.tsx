@@ -44,7 +44,7 @@ export const About = () => {
                 <p>
                   I&apos;m Yohji Min, a senior at Northwestern University
                   studying Computer Science and Radio/Television/Film. I currently
-                  work as an AI product manager intern on the TikTok LIVE Ecosystem
+                  work as an AI product manager on the TikTok LIVE Ecosystem
                   Governance team. Years
                   spent living across China, Canada, and the United States have
                   given me a global lens on how people, cultures, and markets

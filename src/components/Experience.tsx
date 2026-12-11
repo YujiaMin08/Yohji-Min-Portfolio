@@ -184,7 +184,7 @@ type ExperienceRow = {
 const EXPERIENCE_ROWS: ExperienceRow[] = [
   {
     date: "JUL 2026 - PRESENT",
-    role: "AI Product Manager Intern",
+    role: "AI Product Manager",
     company: "TikTok LIVE - Ecosystem Governance",
     link: "https://www.tiktok.com/",
     logo: "/logos/tiktok.png",

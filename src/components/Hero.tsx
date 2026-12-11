@@ -37,7 +37,7 @@ export const Hero = () => {
               I'm Yohji Min, a senior at Northwestern University studying Computer Science and Radio/Television/Film, 
               building the future of Generative AI and immersive experiences through 
               product management, full-stack engineering, and creative vision.
-              {" "}I'm currently an AI product manager intern on the TikTok LIVE Ecosystem Governance team.
+              {" "}I'm currently an AI product manager on the TikTok LIVE Ecosystem Governance team.
             </p>
           </motion.div>
 

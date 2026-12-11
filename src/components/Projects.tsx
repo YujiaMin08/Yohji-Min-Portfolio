@@ -221,6 +221,17 @@ export const Projects = () => {
   const projects: Omit<ProjectCardProps, "onPlayDemo">[] = [
     {
       icon: BookOpen,
+      date: "DEC 2026",
+      category: "Interactive Research · Workplace Learning",
+      title: "Learning on the job",
+      description:
+        "A bilingual interactive story about how interns learn through projects, mentorship, and AI. Built from two interviews and six research sources for CFS388, with branching choices and a field notebook.",
+      tags: ["Interactive Story", "Workplace Learning", "Research", "JavaScript"],
+      link: "https://yujiamin08.github.io/learning-on-the-job/",
+      media: { kind: "image", src: "/projects/learning-on-the-job.jpg" },
+    },
+    {
+      icon: BookOpen,
       date: "NOV 2025",
       category: "AI · GenUI · Education",
       title: "Axiom — Where Understanding Takes Form",
